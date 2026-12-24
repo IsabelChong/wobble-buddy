@@ -4,9 +4,9 @@ A squishy pink desk pet that lives on a 1.44" screen. He wobbles, blinks, shuffl
 
 Built with an Arduino Uno, which has only 2 KB of memory.
 
-[![The buddy sliding from wall to wall as the button is pressed](docs/demo.gif)](docs/demo.mp4)
+![The buddy sliding from wall to wall as the button is pressed](docs/demo.gif)
 
-*The real device. Each button press turns gravity by 90°. [Watch the full video](docs/demo.mp4).*
+*The real device. Each button press turns gravity by 90°. [Download the full video](docs/demo.mp4?raw=true).*
 
 ## ✨ What he does
 
